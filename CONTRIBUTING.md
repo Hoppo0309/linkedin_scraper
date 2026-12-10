@@ -14,7 +14,7 @@ Thank you for your interest in contributing to LinkedIn Scraper! This document p
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/joeyism/linkedin_scraper.git
+   git clone https://github.com/Hoppo0309/linkedin_scraper.git
    cd linkedin_scraper
    ```
 

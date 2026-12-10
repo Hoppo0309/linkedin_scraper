@@ -50,7 +50,7 @@ pip install linkedin-scraper==2.11.2
 
 To test that this works, you can clone this repo, install dependencies with
 ```
-git clone https://github.com/joeyism/linkedin_scraper.git
+git clone https://github.com/Hoppo0309/linkedin_scraper.git
 cd linkedin_scraper
 pip3 install -e .
 ```
@@ -419,6 +419,6 @@ This tool is for educational purposes only. Make sure to comply with LinkedIn's 
 
 ## Links
 
-- [GitHub Repository](https://github.com/joeyism/linkedin_scraper)
-- [Issue Tracker](https://github.com/joeyism/linkedin_scraper/issues)
+- [GitHub Repository](https://github.com/Hoppo0309/linkedin_scraper)
+- [Issue Tracker](https://github.com/Hoppo0309/linkedin_scraper/issues)
 - [PyPI Package](https://pypi.org/project/linkedin-scraper/)

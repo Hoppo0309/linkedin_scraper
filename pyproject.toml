@@ -51,10 +51,10 @@ dev = [
 linkedin-scraper = "linkedin_scraper.cli:cli_entry"
 
 [project.urls]
-Homepage = "https://github.com/joeyism/linkedin_scraper"
-Documentation = "https://github.com/joeyism/linkedin_scraper#readme"
-Repository = "https://github.com/joeyism/linkedin_scraper"
-Issues = "https://github.com/joeyism/linkedin_scraper/issues"
+Homepage = "https://github.com/Hoppo0309/linkedin_scraper"
+Documentation = "https://github.com/Hoppo0309/linkedin_scraper#readme"
+Repository = "https://github.com/Hoppo0309/linkedin_scraper"
+Issues = "https://github.com/Hoppo0309/linkedin_scraper/issues"
 
 [tool.setuptools]
 packages = [

@@ -38,8 +38,8 @@ setup(
     long_description_content_type='text/markdown',
     author='Joey Sham',
     author_email='sham.joey@gmail.com',
-    url='https://github.com/joeyism/linkedin_scraper',
-    download_url='https://github.com/joeyism/linkedin_scraper/archive/refs/tags/' + version + '.tar.gz',
+    url='https://github.com/Hoppo0309/linkedin_scraper',
+    download_url='https://github.com/Hoppo0309/linkedin_scraper/archive/refs/tags/' + version + '.tar.gz',
     keywords=['linkedin', 'scraping', 'scraper', 'async', 'playwright', 'profiles'],
     license='Apache 2.0',
     python_requires='>=3.8',
@@ -65,8 +65,8 @@ setup(
         ],
     },
     project_urls={
-        'Bug Reports': 'https://github.com/joeyism/linkedin_scraper/issues',
-        'Source': 'https://github.com/joeyism/linkedin_scraper',
-        'Documentation': 'https://github.com/joeyism/linkedin_scraper#readme',
+        'Bug Reports': 'https://github.com/Hoppo0309/linkedin_scraper/issues',
+        'Source': 'https://github.com/Hoppo0309/linkedin_scraper',
+        'Documentation': 'https://github.com/Hoppo0309/linkedin_scraper#readme',
     },
 )
